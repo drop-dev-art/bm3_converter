@@ -1,0 +1,15 @@
+schema_version = "1.0.0"
+id = "aicodegen_ng_bm3_converter"
+name = "BM3 Importer (.BM3)"
+version = "1.0.0"
+tagline = "Import BM3 files"
+maintainer = "AICodeGen-ng"
+type = "add-on"
+tags = ["Import-Export"]
+blender_version_min = "4.0.0"
+license = ["ANTI-SOURCE"]
+copyright = [
+    "2026 AICodeGen-ng",
+]
+[permissions]
+files = "Import BM3 files"
